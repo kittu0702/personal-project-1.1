@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lumina Hotel - Gallery</title>
+    <link rel="stylesheet" href="hotel-styles.css">
+    <link rel="stylesheet" href="theme-neon.css">
+    <link rel="stylesheet" href="css/gallery.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Light Beam Background Animation -->
+    <div class="light-beam-bg">
+        <div class="light-beam"></div>
+        <div class="beam-glow"></div>
+        <div class="beam-aura"></div>
+        <div class="beam-soft-glow"></div>
+        
+        <!-- Light Pooling at Bottom -->
+        <div class="light-pool-bottom">
+            <div class="pool-main"></div>
+            <div class="pool-wedge left-wedge"></div>
+            <div class="pool-wedge right-wedge"></div>
+            <div class="pool-flow-left"></div>
+            <div class="pool-flow-right"></div>
+            <div class="pool-overflow"></div>
+        </div>
+        
+        <!-- Grid Background -->
+        <div class="grid-background"></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <h1>LUMINA</h1>
+                <span>HOTEL</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="rooms.html">Rooms</a></li>
+                <li><a href="amenities.html">Amenities</a></li>
+                <li><a href="dining.html">Dining</a></li>
+                <li><a href="gallery.html" class="active">Gallery</a></li>
+                <li><a href="#contact" class="book-btn">Book Now</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="gallery-main">
+        <section class="hero">
+            <div class="container">
+                <h1>Visual Journey</h1>
+                <p>Explore the beauty and elegance of Lumina Hotel</p>
+            </div>
+        </section>
+
+        <section class="gallery-filters">
+            <div class="container">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="rooms">Rooms</button>
+                <button class="filter-btn" data-filter="dining">Dining</button>
+                <button class="filter-btn" data-filter="amenities">Amenities</button>
+                <button class="filter-btn" data-filter="exterior">Exterior</button>
+            </div>
+        </section>
+
+        <section class="gallery-grid" id="gallery-container">
+            <!-- Filled by JavaScript -->
+            <div class="loading">Loading gallery...</div>
+        </section>
+    </main>
+
+    <!-- Lightbox Modal -->
+    <div id="lightbox" class="lightbox">
+        <span class="lightbox-close">&times;</span>
+        <img class="lightbox-content" id="lightbox-img">
+        <div class="lightbox-caption" id="lightbox-caption"></div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <h3>LUMINA HOTEL</h3>
+                    <p>Where the future meets luxury</p>
+                </div>
+                <div class="footer-links">
+                    <a href="#privacy">Privacy Policy</a>
+                    <a href="#terms">Terms of Service</a>
+                    <a href="#careers">Careers</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Lumina Hotel. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script type="module" src="/src/js/gallery.js"></script>
+</body>
+</html>

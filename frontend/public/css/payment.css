@@ -1,0 +1,368 @@
+/* Payment Page Styles */
+
+.payment-section {
+    min-height: 100vh;
+    padding: 120px 20px 60px;
+    position: relative;
+    z-index: 1;
+}
+
+.payment-header {
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+.payment-header .page-title {
+    font-size: 3rem;
+    margin-bottom: 15px;
+    background: linear-gradient(135deg, #00f7ff, #0099ff);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.payment-header .page-subtitle {
+    font-size: 1.2rem;
+    color: rgba(0, 247, 255, 0.7);
+    margin-bottom: 20px;
+}
+
+.security-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    background: linear-gradient(135deg, rgba(0, 247, 255, 0.1), rgba(0, 153, 255, 0.1));
+    border: 2px solid rgba(0, 247, 255, 0.3);
+    padding: 12px 30px;
+    border-radius: 50px;
+    font-size: 0.95rem;
+    color: #00f7ff;
+    box-shadow: 0 4px 15px rgba(0, 247, 255, 0.2);
+}
+
+.badge-icon {
+    font-size: 1.2rem;
+}
+
+/* Payment Container */
+.payment-container {
+    display: grid;
+    grid-template-columns: 1fr 1.5fr;
+    gap: 40px;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+/* Booking Summary Card */
+.booking-summary-card {
+    background: linear-gradient(135deg, rgba(20, 20, 40, 0.95), rgba(30, 30, 60, 0.95));
+    border: 2px solid rgba(0, 247, 255, 0.3);
+    border-radius: 20px;
+    padding: 40px;
+    box-shadow: 0 10px 40px rgba(0, 247, 255, 0.2);
+    height: fit-content;
+    position: sticky;
+    top: 100px;
+}
+
+.booking-summary-card h2 {
+    font-size: 1.8rem;
+    color: #00f7ff;
+    margin-bottom: 30px;
+    text-align: center;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.summary-content {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.summary-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 0;
+}
+
+.summary-item .label {
+    color: rgba(0, 247, 255, 0.7);
+    font-size: 0.95rem;
+    font-weight: 500;
+}
+
+.summary-item .value {
+    color: #00f7ff;
+    font-size: 1.1rem;
+    font-weight: 600;
+}
+
+.summary-divider {
+    height: 2px;
+    background: linear-gradient(to right, transparent, rgba(0, 247, 255, 0.5), transparent);
+    margin: 10px 0;
+}
+
+.summary-item.total {
+    padding-top: 20px;
+    border-top: 2px solid rgba(0, 247, 255, 0.3);
+}
+
+.summary-item.total .label {
+    color: #00f7ff;
+    font-size: 1.2rem;
+    font-weight: 700;
+}
+
+.summary-item.total .value {
+    font-size: 2rem;
+    background: linear-gradient(135deg, #00f7ff, #0099ff);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+/* Payment Form Card */
+.payment-form-card {
+    background: linear-gradient(135deg, rgba(20, 20, 40, 0.95), rgba(30, 30, 60, 0.95));
+    border: 2px solid rgba(0, 247, 255, 0.3);
+    border-radius: 20px;
+    padding: 40px;
+    box-shadow: 0 10px 40px rgba(0, 247, 255, 0.2);
+}
+
+.payment-form-card h2 {
+    font-size: 1.8rem;
+    color: #00f7ff;
+    margin-bottom: 30px;
+    text-align: center;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+/* Payment Method Tabs */
+.payment-methods {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    margin-bottom: 40px;
+}
+
+.payment-method-btn {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    padding: 20px 15px;
+    background: linear-gradient(135deg, rgba(20, 20, 40, 0.8), rgba(30, 30, 60, 0.8));
+    border: 2px solid rgba(0, 247, 255, 0.2);
+    border-radius: 15px;
+    color: rgba(0, 247, 255, 0.6);
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-size: 0.9rem;
+    font-weight: 600;
+}
+
+.payment-method-btn:hover {
+    border-color: rgba(0, 247, 255, 0.5);
+    transform: translateY(-3px);
+    box-shadow: 0 6px 20px rgba(0, 247, 255, 0.2);
+}
+
+.payment-method-btn.active {
+    background: linear-gradient(135deg, rgba(0, 247, 255, 0.2), rgba(0, 153, 255, 0.2));
+    border-color: #00f7ff;
+    color: #00f7ff;
+    box-shadow: 0 8px 25px rgba(0, 247, 255, 0.3);
+}
+
+.method-icon {
+    font-size: 2rem;
+}
+
+/* Payment Method Content */
+.payment-method-content {
+    display: none;
+}
+
+.payment-method-content.active {
+    display: block;
+    animation: fadeIn 0.3s ease;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Form Groups */
+.form-group {
+    margin-bottom: 25px;
+}
+
+.form-group label {
+    display: block;
+    color: #00f7ff;
+    font-size: 0.95rem;
+    font-weight: 600;
+    margin-bottom: 10px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.form-group input,
+.form-group select {
+    width: 100%;
+    background: linear-gradient(135deg, rgba(20, 20, 40, 0.9), rgba(30, 30, 60, 0.9));
+    color: #00f7ff;
+    border: 2px solid rgba(0, 247, 255, 0.3);
+    padding: 15px 20px;
+    font-size: 16px;
+    border-radius: 10px;
+    transition: all 0.3s ease;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+    outline: none;
+    border-color: #00f7ff;
+    box-shadow: 0 0 20px rgba(0, 247, 255, 0.4);
+}
+
+.form-group input::placeholder {
+    color: rgba(0, 247, 255, 0.4);
+}
+
+/* Form Row */
+.form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+/* Info Boxes */
+.upi-info,
+.netbanking-info {
+    background: linear-gradient(135deg, rgba(0, 247, 255, 0.05), rgba(0, 153, 255, 0.05));
+    border-left: 4px solid #00f7ff;
+    padding: 20px;
+    border-radius: 10px;
+    margin-top: 20px;
+}
+
+.upi-info p,
+.netbanking-info p {
+    color: rgba(0, 247, 255, 0.8);
+    margin: 10px 0;
+    font-size: 0.95rem;
+}
+
+.upi-info .note {
+    font-size: 0.85rem;
+    color: rgba(0, 247, 255, 0.6);
+    font-style: italic;
+}
+
+/* Payment Button */
+.payment-btn {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    padding: 20px 40px;
+    background: linear-gradient(135deg, #00f7ff, #0099ff);
+    color: #000;
+    border: none;
+    border-radius: 12px;
+    font-size: 1.2rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 6px 25px rgba(0, 247, 255, 0.4);
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-top: 30px;
+}
+
+.payment-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 35px rgba(0, 247, 255, 0.6);
+    background: linear-gradient(135deg, #00ffff, #00ccff);
+}
+
+.payment-btn:active {
+    transform: translateY(-1px);
+}
+
+.payment-btn:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+    transform: none;
+}
+
+.btn-icon {
+    font-size: 1.3rem;
+}
+
+/* Security Info */
+.security-info {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 25px;
+    padding: 15px;
+    background: linear-gradient(135deg, rgba(0, 247, 255, 0.05), rgba(0, 153, 255, 0.05));
+    border-radius: 10px;
+}
+
+.lock-icon {
+    font-size: 1.2rem;
+}
+
+.security-info p {
+    color: rgba(0, 247, 255, 0.7);
+    font-size: 0.9rem;
+    margin: 0;
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+    .payment-container {
+        grid-template-columns: 1fr;
+    }
+    
+    .booking-summary-card {
+        position: relative;
+        top: 0;
+    }
+}
+
+@media (max-width: 768px) {
+    .payment-header .page-title {
+        font-size: 2rem;
+    }
+    
+    .payment-methods {
+        grid-template-columns: 1fr;
+    }
+    
+    .form-row {
+        grid-template-columns: 1fr;
+    }
+    
+    .booking-summary-card,
+    .payment-form-card {
+        padding: 25px;
+    }
+}

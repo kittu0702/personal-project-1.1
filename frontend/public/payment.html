@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Payment - Lumina Hotel</title>
+    <link rel="stylesheet" href="hotel-styles.css">
+    <link rel="stylesheet" href="theme-neon.css">
+    <link rel="stylesheet" href="css/booking-form.css">
+    <link rel="stylesheet" href="css/payment.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Light Beam Background Animation -->
+    <div class="light-beam-bg">
+        <div class="light-beam"></div>
+        <div class="beam-glow"></div>
+        <div class="beam-aura"></div>
+        <div class="beam-soft-glow"></div>
+        
+        <!-- Light Pooling at Bottom -->
+        <div class="light-pool-bottom">
+            <div class="pool-main"></div>
+            <div class="pool-wedge left-wedge"></div>
+            <div class="pool-wedge right-wedge"></div>
+            <div class="pool-flow-left"></div>
+            <div class="pool-flow-right"></div>
+            <div class="pool-overflow"></div>
+        </div>
+        
+        <!-- Grid Background -->
+        <div class="grid-background"></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <a href="index.html">
+                    <h1>LUMINA</h1>
+                    <span>HOTEL</span>
+                </a>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="rooms.html">Rooms</a></li>
+                <li><a href="amenities.html">Amenities</a></li>
+                <li><a href="dining.html">Dining</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Payment Section -->
+    <section class="payment-section">
+        <div class="container">
+            <div class="payment-header">
+                <h1 class="page-title">Complete Your Payment</h1>
+                <p class="page-subtitle">Secure your reservation with our encrypted payment system</p>
+                <div class="security-badge">
+                    <span class="badge-icon">🔒</span>
+                    <span>256-bit SSL Encrypted</span>
+                </div>
+            </div>
+
+            <div class="payment-container">
+                <!-- Booking Summary -->
+                <div class="booking-summary-card">
+                    <h2>Booking Summary</h2>
+                    <div class="summary-content">
+                        <div class="summary-item">
+                            <span class="label">Booking Reference:</span>
+                            <span class="value" id="booking-ref">-</span>
+                        </div>
+                        <div class="summary-item">
+                            <span class="label">Room Type:</span>
+                            <span class="value" id="room-name">-</span>
+                        </div>
+                        <div class="summary-item">
+                            <span class="label">Check-in:</span>
+                            <span class="value" id="check-in">-</span>
+                        </div>
+                        <div class="summary-item">
+                            <span class="label">Check-out:</span>
+                            <span class="value" id="check-out">-</span>
+                        </div>
+                        <div class="summary-item">
+                            <span class="label">Guests:</span>
+                            <span class="value" id="guests">-</span>
+                        </div>
+                        <div class="summary-item">
+                            <span class="label">Number of Nights:</span>
+                            <span class="value" id="nights">-</span>
+                        </div>
+                        <div class="summary-divider"></div>
+                        <div class="summary-item total">
+                            <span class="label">Total Amount:</span>
+                            <span class="value" id="total-amount">$0.00</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Payment Form -->
+                <div class="payment-form-card">
+                    <h2>Payment Details</h2>
+                    
+                    <!-- Payment Method Tabs -->
+                    <div class="payment-methods">
+                        <button class="payment-method-btn active" data-method="card">
+                            <span class="method-icon">💳</span>
+                            <span>Credit/Debit Card</span>
+                        </button>
+                        <button class="payment-method-btn" data-method="upi">
+                            <span class="method-icon">📱</span>
+                            <span>UPI Payment</span>
+                        </button>
+                        <button class="payment-method-btn" data-method="netbanking">
+                            <span class="method-icon">🏦</span>
+                            <span>Net Banking</span>
+                        </button>
+                    </div>
+
+                    <!-- Payment Form -->
+                    <form id="payment-form" data-payment-form>
+                        <!-- Card Payment -->
+                        <div class="payment-method-content active" data-method-content="card">
+                            <div class="form-group">
+                                <label for="card-number">Card Number</label>
+                                <input type="text" id="card-number" name="cardNumber" placeholder="1234 5678 9012 3456" maxlength="19" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="card-name">Cardholder Name</label>
+                                <input type="text" id="card-name" name="cardName" placeholder="John Doe" required>
+                            </div>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="expiry">Expiry Date</label>
+                                    <input type="text" id="expiry" name="expiry" placeholder="MM/YY" maxlength="5" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="cvv">CVV</label>
+                                    <input type="text" id="cvv" name="cvv" placeholder="123" maxlength="3" required>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- UPI Payment -->
+                        <div class="payment-method-content" data-method-content="upi">
+                            <div class="form-group">
+                                <label for="upi-id">UPI ID</label>
+                                <input type="text" id="upi-id" name="upiId" placeholder="yourname@upi">
+                            </div>
+                            <div class="upi-info">
+                                <p>💡 Enter your UPI ID to complete the payment</p>
+                                <p class="note">You will receive a payment request on your UPI app</p>
+                            </div>
+                        </div>
+
+                        <!-- Net Banking -->
+                        <div class="payment-method-content" data-method-content="netbanking">
+                            <div class="form-group">
+                                <label for="bank">Select Bank</label>
+                                <select id="bank" name="bank">
+                                    <option value="">Choose your bank</option>
+                                    <option value="sbi">State Bank of India</option>
+                                    <option value="hdfc">HDFC Bank</option>
+                                    <option value="icici">ICICI Bank</option>
+                                    <option value="axis">Axis Bank</option>
+                                    <option value="kotak">Kotak Mahindra Bank</option>
+                                    <option value="other">Other Banks</option>
+                                </select>
+                            </div>
+                            <div class="netbanking-info">
+                                <p>🔐 You will be redirected to your bank's secure login page</p>
+                            </div>
+                        </div>
+
+                        <!-- Submit Button -->
+                        <button type="submit" class="btn-primary payment-btn">
+                            <span class="btn-icon">🔒</span>
+                            <span class="btn-text">Pay Now</span>
+                        </button>
+
+                        <!-- Security Info -->
+                        <div class="security-info">
+                            <span class="lock-icon">🔒</span>
+                            <p>Your payment information is encrypted and secure</p>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <h3>LUMINA HOTEL</h3>
+                    <p>Where the future meets luxury</p>
+                </div>
+                <div class="footer-links">
+                    <a href="#privacy">Privacy Policy</a>
+                    <a href="#terms">Terms of Service</a>
+                    <a href="#careers">Careers</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Lumina Hotel. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script type="module" src="../src/js/api-client.js"></script>
+    <script type="module" src="../src/js/payment.js"></script>
+</body>
+</html>

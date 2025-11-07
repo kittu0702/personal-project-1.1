@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rooms - Lumina Hotel</title>
+    <link rel="stylesheet" href="hotel-styles.css">
+    <link rel="stylesheet" href="pages-styles.css">
+    <link rel="stylesheet" href="photo-styles.css">
+    <link rel="stylesheet" href="theme-neon.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Light Beam Background Animation -->
+    <div class="light-beam-bg">
+        <div class="light-beam"></div>
+        <div class="beam-glow"></div>
+        <div class="beam-aura"></div>
+        <div class="beam-soft-glow"></div>
+        
+        <!-- Light Pooling at Bottom -->
+        <div class="light-pool-bottom">
+            <div class="pool-main"></div>
+            <div class="pool-wedge left-wedge"></div>
+            <div class="pool-wedge right-wedge"></div>
+            <div class="pool-flow-left"></div>
+            <div class="pool-flow-right"></div>
+            <div class="pool-overflow"></div>
+        </div>
+        
+        <!-- Grid Background -->
+        <div class="grid-background"></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <a href="index.html">
+                    <h1>LUMINA</h1>
+                    <span>HOTEL</span>
+                </a>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="rooms.html" class="active">Rooms</a></li>
+                <li><a href="amenities.html">Amenities</a></li>
+                <li><a href="dining.html">Dining</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="index.html#contact" class="book-btn">Book Now</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1 class="page-title">Luxury Accommodations</h1>
+            <p class="page-subtitle">Experience the future of hospitality in our thoughtfully designed suites</p>
+        </div>
+    </section>
+
+    <!-- Rooms Section -->
+    <section class="rooms-listing">
+        <div class="container">
+            <div class="room-grid">
+                <!-- Deluxe Room -->
+                <div class="room-card">
+                    <div class="room-image">
+                        <img src="https://images.unsplash.com/photo-1611892440504-42a792e24d0c?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1470&q=80" alt="Deluxe Room">
+                        <div class="room-price">From $299/night</div>
+                    </div>
+                    <div class="room-details">
+                        <h3>Deluxe Room</h3>
+                        <p class="room-description">Experience modern luxury in our Deluxe Room, featuring a king-size bed, city views, and premium amenities.</p>
+                        <div class="room-features">
+                            <span><i class="fas fa-ruler"></i> 350 sq.ft.</span>
+                            <span><i class="fas fa-bed"></i> 1 King Bed</span>
+                            <span><i class="fas fa-user"></i> 2 Guests</span>
+                        </div>
+                        <div class="room-amenities">
+                            <span><i class="fas fa-wifi"></i> Free WiFi</span>
+                            <span><i class="fas fa-tv"></i> Smart TV</span>
+                            <span><i class="fas fa-coffee"></i> Coffee Maker</span>
+                        </div>
+                        <a href="#book-now" class="book-now-btn">Book Now</a>
+                    </div>
+                </div>
+
+                <!-- Executive Suite -->
+                <div class="room-card featured">
+                    <div class="room-badge">Most Popular</div>
+                    <div class="room-image">
+                        <img src="https://images.unsplash.com/photo-1566665797739-1674de7a421a?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1074&q=80" alt="Executive Suite">
+                        <div class="room-price">From $499/night</div>
+                    </div>
+                    <div class="room-details">
+                        <h3>Executive Suite</h3>
+                        <p class="room-description">Indulge in our spacious Executive Suite with separate living area, premium amenities, and stunning city views.</p>
+                        <div class="room-features">
+                            <span><i class="fas fa-ruler"></i> 650 sq.ft.</span>
+                            <span><i class="fas fa-bed"></i> 1 King Bed</span>
+                            <span><i class="fas fa-user"></i> 3 Guests</span>
+                        </div>
+                        <div class="room-amenities">
+                            <span><i class="fas fa-wifi"></i> Premium WiFi</span>
+                            <span><i class="fas fa-cocktail"></i> Mini Bar</span>
+                            <span><i class="fas fa-bath"></i> Rain Shower</span>
+                        </div>
+                        <a href="#book-now" class="book-now-btn">Book Now</a>
+                    </div>
+                </div>
+
+                <!-- Presidential Suite -->
+                <div class="room-card">
+                    <div class="room-image">
+                        <img src="https://images.unsplash.com/photo-1582719508461-905c673771fd?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1025&q=80" alt="Presidential Suite">
+                        <div class="room-price">From $899/night</div>
+                    </div>
+                    <div class="room-details">
+                        <h3>Presidential Suite</h3>
+                        <p class="room-description">The ultimate in luxury living with a spacious bedroom, living room, dining area, and premium services.</p>
+                        <div class="room-features">
+                            <span><i class="fas fa-ruler"></i> 1200 sq.ft.</span>
+                            <span><i class="fas fa-bed"></i> 1 King Bed</span>
+                            <span><i class="fas fa-user"></i> 4 Guests</span>
+                        </div>
+                        <div class="room-amenities">
+                            <span><i class="fas fa-spa"></i> Private Spa</span>
+                            <span><i class="fas fa-utensils"></i> Dining Area</span>
+                            <span><i class="fas fa-concierge-bell"></i> Butler Service</span>
+                        </div>
+                        <a href="#book-now" class="book-now-btn">Book Now</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Room Comparison -->
+    <section class="room-comparison">
+        <div class="container">
+            <h2 class="section-title">Room Comparison</h2>
+            <div class="comparison-table">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Room Type</th>
+                            <th>Size</th>
+                            <th>Max Guests</th>
+                            <th>Bed Type</th>
+                            <th>Starting Rate</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Deluxe Room</td>
+                            <td>350 sq.ft.</td>
+                            <td>2</td>
+                            <td>1 King Bed</td>
+                            <td>$299</td>
+                        </tr>
+                        <tr>
+                            <td>Executive Suite</td>
+                            <td>650 sq.ft.</td>
+                            <td>3</td>
+                            <td>1 King Bed</td>
+                            <td>$499</td>
+                        </tr>
+                        <tr>
+                            <td>Presidential Suite</td>
+                            <td>1200 sq.ft.</td>
+                            <td>4</td>
+                            <td>1 King Bed</td>
+                            <td>$899</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-brand">
+                <h3>LUMINA HOTEL</h3>
+                <p>Where the future meets luxury</p>
+            </div>
+            <div class="footer-links">
+                <a href="#privacy">Privacy Policy</a>
+                <a href="#terms">Terms of Service</a>
+                <a href="#careers">Careers</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 Lumina Hotel. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="api-client.js"></script>
+    <script src="rooms-page.js"></script>
+    <script src="hotel-script.js"></script>
+</body>
+</html>

@@ -1,0 +1,197 @@
+/* Amenities Page Styles */
+.amenities-main {
+    padding:  0;
+    min-height: auto;
+    position: relative;
+    z-index: 1;
+}
+
+.hero {
+    text-align: center;
+    padding: 0;
+    margin-top: 0;
+    margin-bottom: 0;
+    position: relative;
+}
+
+.hero h1 {
+    font-size: 2.2rem;
+    margin: 0.25rem 0;
+    background: linear-gradient(90deg, #fdf5ed, #b8e1ff);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    text-shadow: 0 0 30px rgba(253, 245, 237, 0.5);
+    font-family: 'Cormorant Garamond', serif;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.hero p {
+    font-size: 1.1rem;
+    margin: 0.25rem 0;
+    color: #d4a373;
+    font-weight: 300;
+    letter-spacing: 1px;
+}
+
+.amenities-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 2rem;
+    padding: 1rem;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.amenity-card {
+    background: rgba(59, 42, 31, 0.4);
+    backdrop-filter: blur(10px);
+    border-radius: 15px;
+    overflow: hidden;
+    transition: all 0.4s ease;
+    border: 1px solid rgba(253, 245, 237, 0.1);
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.4);
+    position: relative;
+}
+
+.amenity-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(135deg, rgba(253, 245, 237, 0.05) 0%, transparent 100%);
+    opacity: 0;
+    transition: opacity 0.4s ease;
+    pointer-events: none;
+}
+
+.amenity-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 45px rgba(184, 225, 255, 0.2),
+                0 0 30px rgba(253, 245, 237, 0.1);
+    border-color: rgba(253, 245, 237, 0.3);
+}
+
+.amenity-card:hover::before {
+    opacity: 1;
+}
+
+.amenity-image {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-bottom: 1px solid rgba(253, 245, 237, 0.1);
+    filter: brightness(0.9);
+    transition: filter 0.4s ease;
+}
+
+.amenity-card:hover .amenity-image {
+    filter: brightness(1.1);
+}
+
+.amenity-content {
+    padding: 1.8rem;
+}
+
+.amenity-content h3 {
+    color: #fdf5ed;
+    margin-bottom: 0.8rem;
+    font-size: 1.6rem;
+    font-family: 'Cormorant Garamond', serif;
+    font-weight: 600;
+    text-shadow: 0 0 10px rgba(253, 245, 237, 0.3);
+}
+
+.amenity-content p {
+    color: #d4a373;
+    line-height: 1.7;
+    margin-bottom: 1.2rem;
+    font-size: 0.95rem;
+}
+
+.amenity-features {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.6rem;
+    margin-top: 1.2rem;
+}
+
+.feature-tag {
+    background: rgba(253, 245, 237, 0.08);
+    color: #b8e1ff;
+    padding: 0.4rem 1rem;
+    border-radius: 20px;
+    font-size: 0.85rem;
+    border: 1px solid rgba(184, 225, 255, 0.2);
+    transition: all 0.3s ease;
+}
+
+.feature-tag:hover {
+    background: rgba(253, 245, 237, 0.15);
+    border-color: rgba(184, 225, 255, 0.4);
+    transform: translateY(-2px);
+}
+
+.loading {
+    text-align: center;
+    padding: 3rem;
+    color: #fdf5ed;
+    grid-column: 1 / -1;
+    font-size: 1.2rem;
+    text-shadow: 0 0 20px rgba(253, 245, 237, 0.5);
+}
+
+.no-results, .error-message {
+    text-align: center;
+    padding: 3rem;
+    color: #d4a373;
+    grid-column: 1 / -1;
+    font-size: 1.1rem;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .amenities-grid {
+        grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+        gap: 1.5rem;
+        padding: 0.5rem;
+    }
+    
+    .hero {
+        padding: 1.2rem 1rem 0.8rem;
+        margin-top: 80px;
+    }
+    
+    .hero h1 {
+        font-size: 1.8rem;
+    }
+    
+    .hero p {
+        font-size: 1rem;
+    }
+    
+    .amenity-content h3 {
+        font-size: 1.4rem;
+    }
+}
+
+/* Animation */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.amenity-card {
+    animation: fadeIn 0.5s ease-out forwards;
+    opacity: 0;
+}
+
+.amenity-card:nth-child(1) { animation-delay: 0.1s; }
+.amenity-card:nth-child(2) { animation-delay: 0.2s; }
+.amenity-card:nth-child(3) { animation-delay: 0.3s; }
+.amenity-card:nth-child(4) { animation-delay: 0.4s; }
+.amenity-card:nth-child(5) { animation-delay: 0.5s; }
+.amenity-card:nth-child(6) { animation-delay: 0.6s; }
